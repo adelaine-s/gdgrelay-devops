@@ -7,7 +7,10 @@ A platform for running a student club: events, meetings, tasks and members in on
 - **Live site**: https://relay-g5-web.azurewebsites.net (initial loading may take a little longer due to server cold starts)
 - **Repository w/ devops**: https://github.com/adelaine-s/GDGRelay
 
-For a detailed overview of the project's features and functionality, please refer to docs/GDGRelay_report.
+For an overview of the project documentation, please refer to:
+
+- `docs/GDGRelay_report` - Detailed project features and functionality.
+- `docs/contributions` - Commit history and individual contributions.
 
 The source code repository is kept private because the application was developed for our campus's Google Developer Groups (GDG) club and includes internal club-related information and functionality. If you are interested in learning more about the project, please feel free to contact me!
 
