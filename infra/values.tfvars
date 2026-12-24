@@ -1,0 +1,2 @@
+prefix   = "gdgrelay"
+location = "canadaeast"
